@@ -12,20 +12,6 @@ function App() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
   }, [tasks]);
 
-  useEffect(() => {
-    async function fetchTasks() {
-      const response = await fetch(
-        "https://jsonplaceholder.typicode.com/todos?_limit=10",
-      );
-      const data = await response.json();
-      console.log(data);
-
-      setTasks(data);
-    }
-    // SE QUISER CHAMAR API PARA CHAMAR TAREFAS
-    // fetchTasks();
-  }, []);
-
   function onTaskClick(taskId) {
     const newTasks = tasks.map((task) => {
       //PRECISO ATUALIZAR ESSA TAREFA

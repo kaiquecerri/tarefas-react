@@ -7,11 +7,11 @@ import TaskPage from './Pages/TaskPage.jsx'
 
 
 import {
-  createBrowserRouter,
+  createHashRouter,
   RouterProvider,
 } from "react-router-dom";
 
-let router = createBrowserRouter([
+let router = createHashRouter([
   {
     path: "/",
     Component: App,
